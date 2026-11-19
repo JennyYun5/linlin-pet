@@ -1,0 +1,19 @@
+{
+  "name": "琳琳的小跟班",
+  "short_name": "琳琳小跟班",
+  "description": "琳琳 IP 的桌面小宠物，摸摸头、喂饼干、陪她玩一会儿。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbe8ee",
+  "theme_color": "#f7d9df",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
